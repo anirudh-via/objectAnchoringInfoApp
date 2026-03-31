@@ -1,0 +1,15 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = "postgresql://user@localhost:5432/viadb?schema=public"
+}
+
+model SceneObject {
+  id         Int      @id @default(autoincrement())
+  label      String
+  visibility String
+  createdAt  DateTime @default(now())
+}
